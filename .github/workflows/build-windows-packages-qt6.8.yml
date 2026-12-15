@@ -74,7 +74,7 @@ jobs:
 
       - name: Set mingw32 path (64 bit)
         if: ${{ matrix.config.arch == 'x64' }}
-        run: echo "$env:IQTA_TOOLS\mingw1310_64\bin\" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+        run: echo "$env:IQTA_TOOLS\mingw1510_64\bin\" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
 
       - name: Find and fix NSIS script for Qt6
         if: ${{ matrix.config.portable == false }}
