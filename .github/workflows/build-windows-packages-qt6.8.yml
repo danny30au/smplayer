@@ -63,7 +63,7 @@ jobs:
         if: ${{ matrix.config.arch == 'x64' }}
         uses: jurplel/install-qt-action@v3
         with:
-          aqtversion: '==3.1.*'
+          aqtversion: '==3.3.*'
           version: '6.12.*'
           host: 'windows'
           target: 'desktop'
