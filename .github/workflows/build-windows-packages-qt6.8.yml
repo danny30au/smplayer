@@ -64,13 +64,13 @@ jobs:
         uses: jurplel/install-qt-action@v4
         with:
           aqtversion: '==3.3.*'
-          version: '6.12'
+          version: '6.12.*'
           host: 'windows'
           target: 'desktop'
           arch: 'win64_mingw'
           tools: 'tools_mingw1310'
           modules: 'qt5compat'
-          extra: '--base https://mirrors.ocf.berkeley.edu/qt'
+          aqtsource: 'git+https://github.com/miurahr/aqtinstall.git'
 
       - name: Set mingw32 path (64 bit)
         if: ${{ matrix.config.arch == 'x64' }}
