@@ -140,7 +140,7 @@ jobs:
       - name: Copy Qt6 DLLs for NSIS
         if: ${{ matrix.config.portable == false }}
         run: |
-          $qtBinPath = "$env:IQTA_TOOLS\mingw1310_64\bin"
+          $qtBinPath = "$env:IQTA_TOOLS\mingw1510_64\bin"
           $targetDir = "."
           
           # Try to determine the correct target directory based on NSIS script location
@@ -203,7 +203,7 @@ jobs:
             Write-Host "Qt6Core.dll found in current directory"
           } else {
             # Try to copy it again
-            $qtBinPath = "$env:IQTA_TOOLS\mingw1310_64\bin"
+            $qtBinPath = "$env:IQTA_TOOLS\mingw1510_64\bin"
             if (Test-Path "$qtBinPath\Qt6Core.dll") {
               Copy-Item "$qtBinPath\Qt6Core.dll" ".\" -ErrorAction SilentlyContinue
               Write-Host "Copied Qt6Core.dll to current directory"
